@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sonicert": {
+      "command": "npx",
+      "args": ["-y", "@sonicert/mcp"],
+      "env": {
+        "SONICERT_API_KEY": "${SONICERT_API_KEY}",
+        "SONICERT_MCP_ALLOWED_DIRS": "${HOME}/Music,${HOME}/Downloads"
+      }
+    }
+  }
+}

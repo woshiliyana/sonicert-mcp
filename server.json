@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.sonicert/mcp",
+  "description": "AI music detection (codec-resilient v2.4 API) and HMAC receipt verification for local audio.",
+  "websiteUrl": "https://sonicert.com/developers",
+  "repository": {
+    "url": "https://github.com/woshiliyana/sonicert-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@sonicert/mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "SONICERT_API_KEY",
+          "description": "Paid-credit Sonicert Bearer API key (sc_live_...) created in sonicert.com/dashboard#developer-api.",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "SONICERT_MCP_ALLOWED_DIRS",
+          "description": "Comma-separated list of local directories this MCP server is allowed to read audio files from.",
+          "isRequired": true,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

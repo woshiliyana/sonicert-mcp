@@ -1,0 +1,41 @@
+{
+  "name": "@sonicert/mcp",
+  "version": "0.1.0",
+  "description": "Local stdio MCP client for Sonicert AI music detection API and HMAC receipt verification.",
+  "mcpName": "com.sonicert/mcp",
+  "type": "module",
+  "license": "MIT",
+  "author": "Sonicert <support@sonicert.com>",
+  "homepage": "https://sonicert.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/woshiliyana/sonicert-mcp.git"
+  },
+  "bin": {
+    "sonicert-mcp": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test dist-tests/*.test.js",
+    "test:all": "tsc -p tsconfig.test.json && node --test dist-tests/tests/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "packageManager": "pnpm@10.33.2+sha512.a90faf6feeab71ad6c6e57f94e0fe1a12f5dcc22cd754db40ae9593eb6a3e0b6b12e3540218bb37ae083404b1f2ce6db2a4121e979829b4aff94b99f49da1cf8"
+}
